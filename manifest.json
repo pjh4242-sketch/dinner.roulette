@@ -1,0 +1,14 @@
+{
+  "name": "저녁 메뉴 룰렛",
+  "short_name": "저녁룰렛",
+  "lang": "ko",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#cdd8ff",
+  "theme_color": "#cdd8ff",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
